@@ -1,0 +1,39 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.green-button {
+  background-color: limegreen;
+  cursor: pointer;
+}
+.green-button:hover {
+  background-color: forestgreen;
+}
+
+.blue-button {
+  background-color: deepskyblue;
+  cursor: pointer;
+}
+.blue-button:hover {
+  background-color: dodgerblue;
+}
+
+.red-button {
+  background-color: crimson;
+  cursor: pointer;
+}
+.red-button:hover {
+  background-color: darkred;
+}
+
+.fancy-button{
+  background: linear-gradient(45deg, #ff6ec4, #7873f5);
+  color: white;
+  border: none;
+}
+.fancy-button:hover{
+  background: linear-gradient(45deg, #7873f5, #ff6ec4);
+}
